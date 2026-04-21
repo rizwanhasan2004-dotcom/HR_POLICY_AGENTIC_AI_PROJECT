@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langgraph
+chromadb
+streamlit
+python-dotenv
+sentence-transformers
+ragas
+pandas
+langchain-huggingface
+langchain-community
